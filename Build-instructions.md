@@ -5,3 +5,4 @@ Pcb2Photon is built using Swift (>=4.0) & SPM. This means that it is limited to 
 After correctly installing Swift and the Swift Package Manager. Download the project and on its directory level run the following command:
 `swift build`
 
+This will build the project for you and create a command line executable.
